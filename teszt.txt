@@ -1,0 +1,156 @@
+A tesztfeladatok:
+1. Mi az a repository (repo) Gitben?
+A) Egy programozási nyelv
+*B) Egy projekt mappája, amit Git kezel
+C) Egy adatbázis szerver
+D) Egy operációs rendszer
+
+2. Mit csinál a git clone parancs?
+A) Törli a repository-t
+*B) Letölti a teljes repository-t egy távoli helyről
+C) Új branch-et hoz létre
+D) Commitot készít
+
+3. Mire való a git commit?
+A) Feltölti a fájlokat GitHubra
+*B) Elmenti a staging terület tartalmát verzióként
+C) Letölti a változtatásokat
+D) Törli a módosításokat
+
+4. Mit jelent a staging area?
+A) Törölt fájlok helye
+*B) Ide kerülnek a commit előtt kiválasztott változtatások
+C) A GitHub tárhely
+D) A branch lista
+
+5. Melyik paranccsal adsz hozzá egy konkrét fájlt a staging area-hoz?
+A) git stage file.txt
+*B) git add file.txt
+C) git commit file.txt
+D) git push file.txt
+
+6. Mit csinál a git push?
+A) Letölti a változtatásokat
+*B) Feltölti a lokális commitokat a távoli repository-ba
+C) Törli a branch-et
+D) Átvált másik branch-re
+
+7. Mit csinál a git pull?
+A) Feltölti a fájlokat
+*B) Letölti és összevonja a távoli változtatásokat
+C) Törli a commitokat
+D) Létrehoz egy új repót
+
+8. Mi az a branch?
+A) Egy fájl típus
+*B) A projekt egy külön fejlesztési ága
+C) Egy commit
+D) Egy hiba
+
+9. Melyik parancs listázza a branch-eket?
+A) git branches
+B) git list
+*C) git branch
+D) git show
+
+10. Mit csinál a git checkout?
+A) Commitot hoz létre
+*B) Branch-et vált vagy fájlokat állít vissza
+C) Feltölti a kódot
+D) Törli a repository-t
+
+11. Mi az a merge?
+A) Egy fájl törlése
+*B) Két branch összevonása
+C) Commit visszavonása
+D) Repo klónozás
+
+12. Mit csinál a git diff?
+A) Feltölti a különbségeket
+*B) Megmutatja a változtatásokat két állapot között
+C) Törli a fájlokat
+D) Új branch-et hoz létre
+
+13. Mi az a conflict (konfliktus)?
+A) Internet hiba
+*B) Amikor két változtatás ütközik
+C) Amikor nincs commit
+D) Amikor törlődik a repo
+
+14. Hogyan hozol létre új branch-et és azonnal át is váltasz rá?
+A) git new branch
+*B) git checkout -b név
+C) git create név
+D) git init branch
+
+15. Hogyan nevezel át egy branch-et?
+A) git rename
+*B) git branch -m
+C) git change
+D) git edit
+
+16. Mit csinál a git fetch?
+A) Feltölti a változtatásokat
+*B) Letölti a távoli adatokat, de nem merge-eli
+C) Törli a fájlokat
+D) Commitot készít
+
+17. Mi az a working directory?
+A) A távoli szerver
+*B) Az aktuális munkamappa fájlokkal
+C) A commit lista
+D) A Git konfiguráció
+
+18. Mit csinál a git rm?
+A) Új fájlt hoz létre
+*B) Törli a fájlt és stagingbe teszi a törlést
+C) Commitot készít
+D) Branch-et vált
+
+19. Hogyan nézed meg a commit előzményeket rövid formában?
+A) git history
+*B) git log --oneline
+C) git commits
+D) git shortlog only
+
+20. Melyik paranccsal tudsz egy adott commitra visszalépni ideiglenesen?
+A) git jump
+*B) git checkout <commit>
+C) git move
+D) git back
+
+21. Mit csinál a git stash drop?
+A) Visszaállítja a stash-t
+*B) Törli a stash-ben tárolt változtatásokat
+C) Új stash-t hoz létre
+D) Commitot készít
+
+22. Mi az a cherry-pick Gitben?
+A) Branch törlés
+*B) Egy commit átemelése másik branch-be
+C) Repo klónozás
+D) Merge konfliktus
+
+23. Mi a különbség a git merge és a git rebase között?
+A) Nincs különbség
+*B) A merge összevon, a rebase újraírja a történetet
+C) A rebase törli a commitokat
+D) A merge csak GitHubon működik
+
+24. Mit csinál a git stash?
+A) Backup rendszer
+*B) Ideiglenesen elmenti a nem commitolt változásokat
+C) Törli a fájlokat
+D) Branch-et hoz létre
+
+25. Mi a különbség a Git és a GitHub között?
+A) Nincs különbség
+*B) A Git verziókezelő rendszer, a GitHub online tárhely Git projektekhez
+C) A Git csak Windows-on működik
+D) A GitHub egy programozási nyelv
+
+26. Mire való a master (main) branch és a fejlesztési branchek?
+A) Mind ugyanaz
+*B) A master/main a stabil verzió, a fejlesztési branchek új funkciók fejlesztésére szolgálnak
+C) A branchek csak hibákra valók
+D) A master branch törlésre szolgál
